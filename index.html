@@ -116,6 +116,22 @@ footer{border-top:1px solid var(--line);padding:34px 20px calc(34px + max(env(sa
 footer img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);margin-bottom:10px}
 footer b{color:var(--gold2)}
 @media(max-width:720px){.about{grid-template-columns:1fr;text-align:center}.about img{max-width:300px;margin:0 auto}.about .facts{justify-content:center}nav .links{margin-left:0}}
+.cat .count{display:inline-block;margin-top:12px;background:rgba(232,182,76,.15);color:var(--gold2);border:1px solid var(--line);border-radius:99px;padding:3px 14px;font-size:.9rem;font-weight:700}
+.cat .go{display:block;width:fit-content;margin-left:auto;margin-right:auto}
+.searchbox{max-width:520px;margin:0 auto 22px}
+.searchbox input{width:100%;min-height:50px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--cream);font-family:inherit;font-size:1rem;padding:12px 22px;outline:none}
+.searchbox input:focus{border-color:var(--gold)}
+.searchbox input::placeholder{color:var(--mut)}
+.showing{text-align:center;color:var(--mut);margin:-8px 0 20px;font-size:.98rem}
+.showing b{color:var(--gold2)}
+.story{display:flex;flex-direction:column}
+.story .badges{display:flex;gap:8px;flex-wrap:wrap}
+.story .badge.short{background:rgba(255,255,255,.08);color:var(--cream)}
+.story h3{font-size:1.12rem;flex:1}
+.story h3 a:hover{color:var(--gold2)}
+.story .chan-name{color:var(--mut);font-size:.92rem;margin-top:4px}
+.story .watch{justify-content:center;background:rgba(232,182,76,.1)}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--mut);padding:30px 10px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -146,17 +162,19 @@ footer b{color:var(--gold2)}
 <section id="cats"><div class="wrap">
 <div class="sec-head"><div class="orn">✦ ✦ ✦</div><h2>বিভাগসমূহ</h2><p>প্রতিটি ভিডিওর পেছনে একটাই উদ্দেশ্য — আল্লাহর সন্তুষ্টি আর মানুষের উপকার।</p></div>
 <div class="cats">
-<div class="cat"><div class="ic">🎙️</div><h3>গজল</h3><div class="en">Ghazal</div><p>নিজের কণ্ঠে গাওয়া ইসলামিক গজল ও নাশিদ — মা, প্রবাস আর আল্লাহর ভালোবাসার গান।</p><a class="go" href="https://youtube.com/@fazalkorim37?si=X6PFcfEKCkPoqpkS" target="_blank" rel="noopener">@fazalkorim37-তে গজল শুনুন →</a></div>
-<div class="cat"><div class="ic">📖</div><h3>ইসলামিক গল্প</h3><div class="en">Islamic Stories</div><p>সাহাবাদের জীবন, কুরআন ও হাদিসের শিক্ষা — সুন্দর কার্টুন অ্যানিমেশনে, সবার বোঝার মতো করে।</p><a class="go" href="https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u" target="_blank" rel="noopener">@fazalkorimstudio-তে গল্প দেখুন →</a></div>
-<div class="cat"><div class="ic">🎥</div><h3>ভ্লগ</h3><div class="en">Vlog</div><p>সৌদি আরবের প্রবাস জীবন, রিয়াদের পথঘাট আর প্রতিদিনের ছোট ছোট গল্প।</p><a class="go" href="https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u" target="_blank" rel="noopener">@fazalkorimstudio-তে ভ্লগ দেখুন →</a></div>
-<div class="cat"><div class="ic">🛠️</div><h3>টিউটোরিয়াল</h3><div class="en">Tutorials</div><p>AI ভিডিও বানানো, CapCut ও মোবাইল টিপস — সহজ বাংলায়, ধাপে ধাপে।</p><a class="go" href="https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u" target="_blank" rel="noopener">@fazalkorimstudio-তে টিউটোরিয়াল দেখুন →</a></div>
+<div class="cat"><div class="ic">🎙️</div><h3>গজল</h3><div class="en">Ghazal</div><p>নিজের কণ্ঠে গাওয়া ইসলামিক গজল ও নাশিদ — মা, প্রবাস আর আল্লাহর ভালোবাসার গান।</p><span class="count">🎙️ ৩৭টি ভিডিও</span><a class="go" href="https://youtube.com/@fazalkorim37?si=X6PFcfEKCkPoqpkS" target="_blank" rel="noopener">@fazalkorim37-তে গজল শুনুন →</a></div>
+<div class="cat"><div class="ic">📖</div><h3>ইসলামিক গল্প</h3><div class="en">Islamic Stories</div><p>সাহাবাদের জীবন, কুরআন ও হাদিসের শিক্ষা — সুন্দর কার্টুন অ্যানিমেশনে, সবার বোঝার মতো করে।</p><span class="count">📖 ১৬টি ভিডিও</span><a class="go" href="https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u" target="_blank" rel="noopener">@fazalkorimstudio-তে গল্প দেখুন →</a></div>
+<div class="cat"><div class="ic">🎥</div><h3>ভ্লগ</h3><div class="en">Vlog</div><p>সৌদি আরবের প্রবাস জীবন, রিয়াদের পথঘাট আর প্রতিদিনের ছোট ছোট গল্প।</p><span class="count">🎥 ১টি ভিডিও</span><a class="go" href="https://youtube.com/@fazalkorim37?si=X6PFcfEKCkPoqpkS" target="_blank" rel="noopener">@fazalkorim37-তে ভ্লগ দেখুন →</a></div>
+<div class="cat"><div class="ic">🛠️</div><h3>টিউটোরিয়াল</h3><div class="en">Tutorials</div><p>AI ভিডিও বানানো, CapCut ও মোবাইল টিপস — সহজ বাংলায়, ধাপে ধাপে।</p><span class="count">🛠️ ৬টি ভিডিও</span><a class="go" href="https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u" target="_blank" rel="noopener">@fazalkorimstudio-তে টিউটোরিয়াল দেখুন →</a></div>
 </div></div></section>
 
 <section id="stories" style="background:var(--bg2)"><div class="wrap">
-<div class="sec-head"><div class="orn">✦ ✦ ✦</div><h2>জনপ্রিয় গল্প ও ভিডিও</h2><p>প্রতিটি গল্পের শেষে আছে জীবন বদলে দেওয়ার মতো শিক্ষা।</p></div>
+<div class="sec-head"><div class="orn">✦ ✦ ✦</div><h2>সব ভিডিও — ৬০টি</h2><p>দুই YouTube চ্যানেলের সব ভিডিও এক জায়গায় — গজল ৩৭টি, ইসলামিক গল্প ১৬টি, ভ্লগ ১টি, টিউটোরিয়াল ৬টি। যেকোনো কার্ডে ক্লিক করলেই সরাসরি YouTube-এ ভিডিও খুলবে, ইনশাআল্লাহ।</p></div>
 <div class="filters" id="filters">
-<button class="on" data-f="all">সবগুলো</button><button data-f="gojol">গজল</button><button data-f="golpo">ইসলামিক গল্প</button><button data-f="tutorial">টিউটোরিয়াল</button>
+<button class="on" data-f="all">সবগুলো (৬০)</button><button data-f="gojol">🎙️ গজল • Ghazal (৩৭)</button><button data-f="golpo">📖 ইসলামিক গল্প • Islamic Stories (১৬)</button><button data-f="vlog">🎥 ভ্লগ • Vlog (১)</button><button data-f="tutorial">🛠️ টিউটোরিয়াল • Tutorials (৬)</button>
 </div>
+<div class="searchbox"><input id="videoSearch" type="search" placeholder="🔍 ভিডিওর নাম লিখে খুঁজুন…" aria-label="ভিডিও খুঁজুন"></div>
+<p class="showing" id="showing"></p>
 <div class="stories" id="storyGrid"></div>
 </div></section>
 
@@ -253,41 +271,53 @@ footer b{color:var(--gold2)}
 </footer>
 
 <script>
-var STORIES=[
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'উমর (রাঃ)-এর রাতের পাহারা',desc:'খলিফা উমর ইবনুল খাত্তাব (রাঃ) রাতে ঘুরে ক্ষুধার্ত মা ও শিশুদের জন্য নিজে কাঁধে করে খাবার বয়ে আনলেন।',ref:'শিক্ষা: শাসকের দায়িত্ব ও মানুষের সেবা'},
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'আবু জাহেলের গল্প',desc:'অহংকার আর হিংসা মানুষকে কোথায় নিয়ে যায় — মক্কার সেই কঠিন দিনগুলোর শিক্ষণীয় কাহিনি।',ref:'শিক্ষা: অহংকারের পতন অনিবার্য'},
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'উহুদের যুদ্ধের গল্প',desc:'ভাই, স্বামী ও বাবার শাহাদাতের খবর শুনেও আনসার নারী শুধু রাসূলুল্লাহ (সাঃ)-এর খবর জানতে চাইলেন।',ref:'শিক্ষা: রাসূল (সাঃ)-এর প্রতি ভালোবাসা'},
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'নামাজ নিয়ে গল্প',desc:'শয্যাশায়ী তাবেয়ী আমের ইবনে আবদুল্লাহ (রহঃ) শেষ মুহূর্তেও জামাতে নামাজের জন্য ব্যাকুল ছিলেন।',ref:'শিক্ষা: নামাজের গুরুত্ব'},
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'দোয়া — হে আল্লাহ, আমি আর পারছি না',desc:'বারবার গুনাহ, বারবার অনুতাপ — তবু আল্লাহর রহমত থেকে নিরাশ না হওয়ার হৃদয়ছোঁয়া দোয়া।',ref:'শিক্ষা: তওবা ও আল্লাহর রহমত'},
-{cat:'golpo',badge:'ইসলামিক গল্প',title:'সততার গল্প — আলী রাজ',desc:'ছোট্ট আলী রাজ রাস্তায় মানিব্যাগ পেয়ে মালিককে ফিরিয়ে দিলো — সত্যবাদিতা পুণ্যের পথ দেখায়।',ref:'হাদিস: বুখারি ও মুসলিম'},
-{cat:'gojol',badge:'গজল',title:'মায়ের দোয়া',desc:'মায়ের দোয়াই প্রবাসীর সবচেয়ে বড় সম্পদ — নিজের কণ্ঠে গাওয়া হৃদয়ছোঁয়া গজল।',ref:'কণ্ঠ: ফজল করিম 🎙️'},
-{cat:'gojol',badge:'গজল',title:'প্রবাস জীবন',desc:'“কই বাবা, কই মা, কই ভাইবোন — একাকী কেটে যায় প্রবাস জীবন।” প্রবাসীদের মনের কথা সুরে সুরে।',ref:'কণ্ঠ: ফজল করিম 🎙️'},
-{cat:'tutorial',badge:'টিউটোরিয়াল',title:'Muse AI দিয়ে ভিডিও বানানো',desc:'মোবাইল দিয়েই AI কার্টুন গল্পের ভিডিও বানানোর সম্পূর্ণ গাইড — সহজ বাংলায়।',ref:'টিউটোরিয়াল'},
-{cat:'tutorial',badge:'টিউটোরিয়াল',title:'CapCut 4K এক্সপোর্ট',desc:'CapCut থেকে ঝকঝকে 4K কোয়ালিটিতে ভিডিও এক্সপোর্ট করার সঠিক সেটিংস।',ref:'টিউটোরিয়াল'}
-];
+var VIDEOS=[{"cat": "gojol", "id": "zdnjFFCd-0Q", "title": "শাদী মোবারক || Shadi Mubarak"}, {"cat": "gojol", "id": "UBIob-fUWQI", "title": "ওই দেখা যাই সবুজ মিনার মদিনারি পথ || Sobuj Minar"}, {"cat": "gojol", "id": "x8B-ISTEQPE", "title": "ফেরা || Fera || Islamic new gojol 2025"}, {"cat": "gojol", "id": "ludokFyF3BM", "title": "Probashir Eid || প্রবাসীর ঈদ"}, {"cat": "gojol", "id": "CGsCewB1lnM", "title": "সদা ভাসুক || Soda Bashuk || নাতে রাসুল (সা:)"}, {"cat": "gojol", "id": "N9_U_GsWYlE", "title": "মাতৃভাষা দিবসের গজল | ২১শে ফেব্রুয়ারী"}, {"cat": "gojol", "id": "ftnd7-h3Cww", "title": "সূর্যোদয়ে তুমি | Shurjodoye Tumi"}, {"cat": "gojol", "id": "y4jLlwMkxZM", "title": "আমাদের স্বাধীনতা আমাদের সুখ || বিজয় দিবসের গান"}, {"cat": "gojol", "id": "RRCS9LdHnn0", "title": "বিজয় দিবসের গজল | ১৬ই ডিসেম্বর"}, {"cat": "gojol", "id": "kkPhO2YGOsQ", "title": "তুমি রহমান আল্লাহ || Tomi Rohoman Allah"}, {"cat": "gojol", "id": "5KDal-eCtrU", "title": "কালিমার পতাকা উড়াবো || Kalimar Potaka Urabu"}, {"cat": "gojol", "id": "9hWljAT6Iu8", "title": "মাগো আমি যুদ্ধে যেতে চাই"}, {"cat": "gojol", "id": "5bqrBUybyV8", "title": "Pelastiner Joy || ফিলিস্তিনের জয়"}, {"cat": "gojol", "id": "3p7RacQ_gHE", "title": "মায়ের স্মরণে ঈদ যদি আসে || Eid Judi Ase Ma"}, {"cat": "gojol", "id": "ETcJ57QtnZ4", "title": "প্রবাসীদের ঈদের গান || Eid Mubarak"}, {"cat": "gojol", "id": "e6gqvjJY2-w", "title": "সৃষ্টি যত সবার মাঝে সুখের হাওয়া || Romjanul Mubarak"}, {"cat": "gojol", "id": "XWQgTGygvkk", "title": "রমজানের সেরা গজল || Romjanul Mubarak"}, {"cat": "gojol", "id": "CJn0K7w6zjc", "title": "কাবাকে সামনে রেখে কাবার গান, হৃদয় আমার পূর্ণ হল কাবা দর্শনে"}, {"cat": "gojol", "id": "lAnt6zWR6bw", "title": "হৃদয় আমার পূর্ণ হল কাবা দর্শনে"}, {"cat": "gojol", "id": "xf1BT50pcJU", "title": "হৃদয় শীতল করা নাতে রাসুল (সাঃ) || সবুজ মিনার"}, {"cat": "gojol", "id": "wPY-IRXA6YY", "title": "আসছে নতুন গজল, সবুজ মিনার"}, {"cat": "gojol", "id": "iCHY-jNJF8U", "title": "কবিতা-সপ্নসেতু পদ্মা"}, {"cat": "gojol", "id": "j8ri0rjxSR8", "title": "কবিতা - বানভাসি"}, {"cat": "gojol", "id": "4H_0_qSGrhU", "title": "যদি জীবনটা বিলাতে চাও || জাগরণী সংগীত"}, {"cat": "gojol", "id": "-NT4DfE7XpM", "title": "রমজানের চাঁদ || Romjaner Sad"}, {"cat": "gojol", "id": "O01zslxbsfo", "title": "তুমি আসমানে থাকো প্রভু"}, {"cat": "gojol", "id": "nI8g1NfGrX8", "title": "দরুদ পড় || ইসলামি সংগীত"}, {"cat": "gojol", "id": "lNuMGAi0N7o", "title": "কেউ একজন থাকুক || Kew Akjon Thakuk (Short)"}, {"cat": "gojol", "id": "ZrNe9z_g8_U", "title": "হৃদয় আমার পূর্ণ হলো কাবা দরশনে (Short)"}, {"cat": "gojol", "id": "TitVtkQy_5Y", "title": "রিয়াজুল জান্নাহ মসজিদে নববী (Short)"}, {"cat": "gojol", "id": "UESQdYUp3S4", "title": "বাংলা আমার মায়ের ভাষা (Short)"}, {"cat": "gojol", "id": "UqLdCZ3nWmY", "title": "সদা ভাসুক !! Soda Vashuk (Short)"}, {"cat": "gojol", "id": "oSOr-da9P8E", "title": "সাউন্ড ডিজাইনে নতুন দোয়া চাই সকলের (Short)"}, {"cat": "gojol", "id": "miFVyx3sOJ0", "title": "আমার নিঃশ্বাসে বিশ্বাসী প্রিয় নবী (Short)"}, {"cat": "gojol", "id": "6jsKRhwx8cA", "title": "আলহামদুলিল্লাহ (Short)"}, {"cat": "gojol", "id": "8SLHy0E0wS0", "title": "আজ কেন পৃথিবীটা লাগে এতো সুন্দর (Short)"}, {"cat": "gojol", "id": "I1IhWQs-ULw", "title": "আমি এতিম হয়ে কাঁদিনা কেন (Short)"}, {"cat": "golpo", "id": "uvom9BUupQ8", "title": "রিজিকের মালিক আল্লাহ! বৃদ্ধকে সাহায্য করার ফল"}, {"cat": "golpo", "id": "TCCY1fLXC3E", "title": "আল্লাহর ডাক শুনব, আর সাড়া দেব না?! মৃত্যুশয্যায় বুজুর্গের ঘটনা"}, {"cat": "golpo", "id": "d7htGPuJbq4", "title": "রিয়াদের ছোট্ট রুমে বিজয় দিবসের অশ্রু | প্রবাসীর গল্প"}, {"cat": "golpo", "id": "X8iALXndzzA", "title": "সততার গল্প | Sotatar Golpo"}, {"cat": "golpo", "id": "kBy6f8lRXDc", "title": "মায়ের দোয়া কখনো বিফলে যায় না"}, {"cat": "golpo", "id": "aYRjYvSiUC4", "title": "যোগ্যতা আছে, কিন্তু সার্টিফিকেট নেই (Short)"}, {"cat": "golpo", "id": "-a4-D9L4o8o", "title": "জামাইয়ের বদলে নিজের হায়াত চাইছিল (Short)"}, {"cat": "golpo", "id": "z4VxWkkfkkc", "title": "লেপের উষ্ণতা ছেড়ে নামাজ (Short)"}, {"cat": "golpo", "id": "N23lGViRTrk", "title": "সরকারকে দোষ দিই, কিন্তু আমি নিজে কতটা ভালো? (Short)"}, {"cat": "golpo", "id": "FdHRMblz0_s", "title": "হাড়িতে শুধু পানি | খলিফা ওমর (রা.) (Short)"}, {"cat": "golpo", "id": "BRuB5Z-vles", "title": "উহুদ যুদ্ধের এক অবিস্মরণীয় ত্যাগ (Short)"}, {"cat": "golpo", "id": "AdJc9G9rfBo", "title": "হে আল্লাহ আমাকে বদলে দিন | তওবা ও কান্নার দোয়া (Short)"}, {"cat": "golpo", "id": "P9mP_O-zPL4", "title": "আবু জাহেল কাঁপতে কাঁপতে টাকা দিলো কেন? (Short)"}, {"cat": "golpo", "id": "VqjLSBlITFI", "title": "সততাই জান্নাতের পথ | আলীরাজের আমানত (Short)"}, {"cat": "golpo", "id": "XTdLm7ACpxk", "title": "শীতের ফজর ও মৃত্যুর কঠিন বাস্তবতা (Short)"}, {"cat": "golpo", "id": "ApDuJ9UXNOg", "title": "ফজরের পর কুরআন, তারপর মুক্তিযুদ্ধের গান (Short)"}, {"cat": "vlog", "id": "2bJOlzzyntM", "title": "picnic vlog. সৌদিয়ানদের সাথে পিকনিক, Abha, Saudi Arabia"}, {"cat": "tutorial", "id": "ojYoe1UKjT8", "title": "Muse AI A-Z Bangla Guide | ফ্রি ১ বিলিয়ন টোকেন"}, {"cat": "tutorial", "id": "RbhsI8nFkiM", "title": "Meet Muse — ফজল করিমের পার্সোনাল AI এজেন্ট (Short)"}, {"cat": "tutorial", "id": "TIr252X8SzI", "title": "Muse দিয়ে Remotion ভিডিও বানান, ৫টা টুল (Short)"}, {"cat": "tutorial", "id": "eBB8JIQyvXQ", "title": "Muse দিয়ে 3D অ্যানিমেশন ভিডিও বানান (Short)"}, {"cat": "tutorial", "id": "nnv6PzuH9CY", "title": "CapCut Pro ছাড়াই ফ্রি 4K এক্সপোর্ট ট্রিক (Short)"}, {"cat": "tutorial", "id": "_s07NkHrgMQ", "title": "Muse দিয়ে মোশন গ্রাফিক্স, ৮টি ফ্রি টুল গাইড (Short)"}];
+var CATINFO={
+ gojol:{badge:'🎙️ গজল • Ghazal',chan:'@fazalkorim37',watch:'▶ YouTube-এ গজল শুনুন'},
+ golpo:{badge:'📖 ইসলামিক গল্প • Islamic Stories',chan:'@fazalkorimstudio',watch:'▶ YouTube-এ গল্প দেখুন'},
+ vlog:{badge:'🎥 ভ্লগ • Vlog',chan:'@fazalkorim37',watch:'▶ YouTube-এ ভ্লগ দেখুন'},
+ tutorial:{badge:'🛠️ টিউটোরিয়াল • Tutorials',chan:'@fazalkorimstudio',watch:'▶ YouTube-এ টিউটোরিয়াল দেখুন'}
+};
+var BN={'0':'০','1':'১','2':'২','3':'৩','4':'৪','5':'৫','6':'৬','7':'৭','8':'৮','9':'৯'};
+function bn(n){return String(n).replace(/[0-9]/g,function(d){return BN[d];});}
 var grid=document.getElementById('storyGrid');
-function render(f){
+var showing=document.getElementById('showing');
+var curFilter='all',curQuery='';
+function render(){
   grid.innerHTML='';
-  STORIES.filter(function(s){return f==='all'||s.cat===f;}).forEach(function(s){
+  var list=VIDEOS.filter(function(v){
+    if(curFilter!=='all'&&v.cat!==curFilter)return false;
+    if(curQuery&&v.title.toLowerCase().indexOf(curQuery)===-1)return false;
+    return true;
+  });
+  showing.innerHTML='দেখানো হচ্ছে <b>'+bn(list.length)+'টি</b> ভিডিও (মোট ৬০টি)';
+  if(!list.length){
+    var e=document.createElement('div');e.className='empty-msg';
+    e.textContent='এই নামে কোনো ভিডিও পাওয়া যায়নি। অন্য নাম লিখে খুঁজুন।';
+    grid.appendChild(e);return;
+  }
+  list.forEach(function(v){
+    var info=CATINFO[v.cat];
+    var url='https://www.youtube.com/watch?v='+v.id;
     var d=document.createElement('article');d.className='story';
-    d.innerHTML='<span class="badge"></span><h3></h3><p></p><div class="ref"></div><a class="watch" target="_blank" rel="noopener"></a>';
-    d.querySelector('.badge').textContent=s.badge;
-    d.querySelector('h3').textContent=s.title;
-    d.querySelector('p').textContent=s.desc;
-    d.querySelector('.ref').textContent=s.ref;
-    var w=d.querySelector('.watch');
-    if(s.cat==='gojol'){w.href='https://youtube.com/@fazalkorim37?si=X6PFcfEKCkPoqpkS';w.textContent='🎙️ গজল চ্যানেলে শুনুন →';}
-    else if(s.cat==='tutorial'){w.href='https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u';w.textContent='🛠️ টিউটোরিয়াল চ্যানেলে দেখুন →';}
-    else{w.href='https://youtube.com/@fazalkorimstudio?si=ML16WNTgY3Co2Z9u';w.textContent='📖 গল্প চ্যানেলে দেখুন →';}
+    var badges='<div class="badges"><span class="badge">'+info.badge+'</span>';
+    if(v.title.indexOf('(Short)')!==-1)badges+='<span class="badge short">Shorts</span>';
+    badges+='</div>';
+    d.innerHTML=badges+'<h3><a target="_blank" rel="noopener"></a></h3><div class="chan-name">YouTube '+info.chan+'</div><a class="watch" target="_blank" rel="noopener"></a>';
+    var t=d.querySelector('h3 a');t.href=url;t.textContent=v.title;
+    var w=d.querySelector('.watch');w.href=url;w.textContent=info.watch+' →';
     grid.appendChild(d);
   });
 }
-render('all');
+render();
 document.getElementById('filters').addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
   var bs=this.querySelectorAll('button');
   for(var i=0;i<bs.length;i++)bs[i].classList.remove('on');
-  b.classList.add('on');render(b.getAttribute('data-f'));
+  b.classList.add('on');curFilter=b.getAttribute('data-f');render();
+});
+document.getElementById('videoSearch').addEventListener('input',function(){
+  curQuery=this.value.trim().toLowerCase();render();
 });
 document.getElementById('copyTags').addEventListener('click',function(){
   var btn=this;
